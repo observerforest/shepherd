@@ -32,6 +32,7 @@
 | 后台行为清单 | `collaboration/runtime-behaviors.md` |
 | 已定的决定 | `collaboration/decisions.md` |
 | 改动记录 | `collaboration/changes/` |
+| 全仓审查报告 | `collaboration/reviews/` |
 | 踩坑记录 | `collaboration/pitfalls.md` |
 | 通用规则和清单 | 规范包：私有仓库 `observerforest/shepherd` 的 `playbook/`（`global-rules.md`、`review-checklist.md`、`decisions-before-build.md`） |
 

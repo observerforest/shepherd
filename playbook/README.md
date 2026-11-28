@@ -1,4 +1,4 @@
-# 项目规范包 v0.1
+# 项目规范包 v0.2
 
 2026-11-28 · Lyra + Claude · 从 TodoBall 0.6 的踩坑和 11-27 僵尸进程事故里长出来
 
@@ -29,6 +29,7 @@ Lyra 不逐行看代码，但不放弃知道 AI 写了什么的权利。这个�
 | `PROJECT.md` | Lyra 定内容，AI 起草 | 开工时写，定位变了就改 |
 | `collaboration/README.md` | AI | 每加一份文档就加一行目录 |
 | `collaboration/changes/_template.md` | — | 每次改动复制一份 |
+| `collaboration/reviews/_audit-template.md` | 审查的 AI | 全仓审查、事故排查、复审时复制一份 |
 | `collaboration/runtime-behaviors.md` | 执行的 AI | 每次改动涉及后台行为时 |
 | `collaboration/decisions.md` | 执行的 AI 记，Lyra 确认 | 每次有新决定时 |
 | `collaboration/pitfalls.md` | AI 整理，Lyra 确认 | 每次踩坑、每次漏网 |
@@ -50,5 +51,7 @@ Lyra 不逐行看代码，但不放弃知道 AI 写了什么的权利。这个�
 - 改动这个包时，在下面记一笔。
 
 ## 版本记录
+
+- v0.2（2026-11-28）：加全仓审查报告模板 `reviews/_audit-template.md`，开头固定写审查者、被审代码的作者、日期、基线、方法。每条发现加「证据等级」（静态推断 / 已复现 / 真机复现），只读代码得出的严重程度算暂定。起因：Gemini 按 v0.1 对 TodoBall 0.6.0-7 做了一次全仓审查，报告按清单逐类写得很完整，但没写谁审的、哪天审的，31 条新发现也都没跑测试验证——因为 v0.1 只设计了改动内的审查，没有全仓审查的模板。
 
 - v0.1（2026-11-28）：骨架。改动记录模板（开头带给面板读的固定字段）、通用审查清单、全局规则、项目模板。`decisions-before-build.md` 以这里为正本。先在 TodoBall 试用。
