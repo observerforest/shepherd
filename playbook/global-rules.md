@@ -2,7 +2,7 @@
 
 > 这一段由 Lyra 自己贴进 `~/.codex/AGENTS.md` 和 `~/.claude/CLAUDE.md`。其他 AI（Muse 等）用的话，贴进它们各自的说明里。
 >
-> 规范包的正本在私有仓库 `observerforest/shepherd` 的 `playbook/`：审查清单、开工前要定的事、改动记录模板都以那里为准。
+> 规范包的正本在仓库 `observerforest/shepherd` 的 `playbook/`：审查清单、开工前要定的事、改动记录模板都以那里为准。
 
 ## 开工前
 
