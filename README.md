@@ -16,7 +16,7 @@ Programmers working with AI agents don’t have to read every line of code. They
 
 ## 现在：规范包
 
-[`playbook/`](playbook/README.md) 是所有项目共用的规范包，v0.1，先在 TodoBall 上试用。
+[`playbook/`](playbook/README.md) 是所有项目共用的规范包，v0.2，先在 TodoBall 上试用。
 
 | 文件 | 用途 |
 |---|---|
