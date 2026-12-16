@@ -2,7 +2,7 @@
 
 2026-11-28 · Lyra + Claude · 从 TodoBall 0.6 的踩坑和 11-27 僵尸进程事故里长出来
 
-位置：私有仓库 `observerforest/shepherd` 的 `playbook/`。这里是唯一的正本，各项目引用这里，不各自维护副本。
+位置：仓库 `observerforest/shepherd` 的 `playbook/`。这里是唯一的正本，各项目引用这里，不各自维护副本。
 
 ## 为什么有这个包
 
