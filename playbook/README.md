@@ -79,7 +79,7 @@
 | 独立全仓审查或复审 | `$shepherd-audit` | `/shepherd-audit` |
 | 交接 | `$shepherd-handoff` | `/shepherd-handoff` |
 
-例如在 Codex 输入 `$shepherd-init 这是纯静态网页，已有中文决定。请只给开工草稿。` 再核对实际读取的入口、清单和模板。目录可见、正文加载、任务正确完成是三项不同的检查。未显示时先核对当前根目录、目录名、文件和客户端版本。参阅 [Codex Skills](https://developers.openai.com/codex/skills/) 和 [Claude Code Skills](https://code.claude.com/docs/en/skills)。这些参考链接只供人工核对客户端行为，日常流程可离线完成。
+例如在 Codex 输入 `$shepherd-init 这是纯静态网页，已有中文决定。请只给开工草稿。` 再核对实际读取的入口、清单和模板。目录可见、正文加载、任务正确完成是三项不同的检查。未显示时先核对当前根目录、目录名、文件和客户端版本。参阅 [Codex Skills](https://learn.chatgpt.com/docs/build-skills) 和 [Claude Code Skills](https://code.claude.com/docs/en/skills)。这些参考链接只供人工核对客户端行为，日常流程可离线完成。
 
 ## 6. 重复安装、更新与移除
 
