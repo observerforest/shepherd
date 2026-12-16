@@ -1,6 +1,6 @@
 # <项目名>
 
-> 新来的 AI 从这一页开始读。控制在一两页以内：读完这页，应该知道这个项目是什么、哪些线不能碰、去哪找什么。
+> 项目说明，保存在获准的记录区。让接手者读完这一页就能确定任务范围、不能碰的边界和下一份材料。
 
 ## 一句话
 
@@ -8,39 +8,45 @@
 
 ## 现在在哪一步
 
-- 版本 / 阶段：
+- 版本、阶段与核对基线：
 - 正在做：
-- 下一步：
+- 下一步及阻塞：
 
-## 硬规则（不能碰的线）
+## 硬规则与授权
 
-- 身份设置（产品名、应用标识、数据目录、仓库名和可见性、域名、对外服务名）：首次设置或更改前必须 Lyra 确认。
-- <项目特有的，例：不读用户的聊天记录；健康信息永远不公开>
+- 有权确认的项目负责人及授权范围：
+- 产品名、应用标识、数据位置、仓库名和可见性、域名及对外服务名等适用身份，首次设置或更改前由有权者确认。
+- 项目特有边界、允许读取的材料、获准写入的记录区：
+- 未确认的身份、权限与数据安排：
 
 ## 技术栈和结构
 
 - 主要技术：
-- 代码仓库：
-- internal 仓库：
-- 目录地图：<哪个目录放什么，三五行就够>
+- 代码位置与项目根的判定依据：
+- 记录区与项目根的关系：
+- 目录地图：
 
 ## 去哪找什么
 
+下列记录路径以本说明所在的记录区为起点。没有写入位置时只拟草稿，缺少的记录标待补。
+
 | 要找 | 在哪 |
 |---|---|
-| 协作文档目录 | `collaboration/README.md` |
+| 协作索引 | `collaboration/README.md` |
 | 后台行为清单 | `collaboration/runtime-behaviors.md` |
-| 已定的决定 | `collaboration/decisions.md` |
-| 改动记录 | `collaboration/changes/` |
+| 决定及出处 | `collaboration/decisions.md` |
+| 改动记录及其独立审查 | `collaboration/changes/` |
 | 全仓审查报告 | `collaboration/reviews/` |
-| 踩坑记录 | `collaboration/pitfalls.md` |
-| 通用规则和清单 | 规范包：仓库 `observerforest/shepherd` 的 `playbook/`（`global-rules.md`、`review-checklist.md`、`decisions-before-build.md`） |
+| 踩坑与漏网问题 | `collaboration/pitfalls.md` |
+| 交接 | `collaboration/handoffs/` |
+
+另从**目标项目根**读 `.shepherd/playbook/global-rules.md`。同目录下的 `decisions-before-build.md` 与 `review-checklist.md` 按任务读取。不要到记录区的上层寻找另一套规范。
 
 ## 谁负责什么
 
-| 角色 | 谁 |
+| 角色 | 人选与范围 |
 |---|---|
-| 需求、决定、真机测试 | Lyra |
-| 写代码 | |
-| 审查 | （不能和写代码的是同一个） |
-| 整理文档 | |
+| 项目负责人 | |
+| 执行者 | |
+| 独立审查者 | 未参与产出，另用独立窗口 |
+| 验证及文档维护 | |
