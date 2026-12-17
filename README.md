@@ -16,7 +16,7 @@ Programmers working with AI agents don’t have to read every line of code. They
 
 ## 从哪里开始
 
-- **[安装使用](playbook/README.md)** · 规范包 v0.2 可以直接复制到项目里。只用 Markdown 就能开工、记录改动、独立审查、全仓审查和交接。也可以按需加装 [五个 Skill](skills/) 中的任意一个。
+- **[安装使用](playbook/README.md)** · 规范包 v0.3 可以直接复制到项目里。只用 Markdown 就能开工、记录改动、独立审查、全仓审查和交接。也可以按需加装 [五个 Skill](skills/) 中的任意一个。
 - **[阅读案例](cases/todoball/README.md)** · 看 TodoBall 的 28 个开工决定、一次后台进程事故，以及团队怎样重新理解审查证据。案例供单独阅读，不随规范安装。
 
 ## 由来

@@ -20,7 +20,7 @@ pending_decisions: 0
 
 ## 一、审查依据和范围
 
-- 审查清单：项目根的 `.shepherd/playbook/review-checklist.md`（版本）及记录区的 `collaboration/review-checklist.project.md`（如有）
+- 审查清单：项目根的 `.shepherd/playbook/review-checklist.md`（填写本次实际读取的清单版本和日期，本地修改另注明依据）及记录区的 `collaboration/review-checklist.project.md`（如有）
 - 被审基线：<分支、提交、版本号>
 - 范围：<审了哪些目录、多少文件；哪些故意没审>
 - 实际跑过的检查：<脱敏后的命令和结果。没跑的写在第五节>
