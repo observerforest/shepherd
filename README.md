@@ -6,7 +6,7 @@ A few small moons help keep Saturn’s rings in shape. Called shepherd moons, th
 
 Shepherd plays a similar role for Lyra, who works with several AI assistants across multiple projects. A shared set of rules helps her see what each assistant wrote, what it decided on her behalf, what it reviewed, and which decisions are hers to make.
 
-The `playbook/` directory contains collaboration rules, a review checklist, questions to settle before coding begins, and a template for new projects.
+The `playbook/` directory contains collaboration rules, a review checklist, questions to settle before coding begins, and a template for new projects. The `skills/` directory contains five optional Skills, and the TodoBall case studies in `cases/` are read separately and excluded from the playbook installation.
 
 Programmers working with AI agents don’t have to read every line of code. They still need an effective review process, and they should never give up the right to know what the AI wrote.
 
