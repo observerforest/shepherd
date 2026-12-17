@@ -67,7 +67,7 @@
 | 工作 | 可以怎样说 | 应该得到什么 |
 |---|---|---|
 | 开工 | 这是静态网页，中文已定。帮我筛选上线前要定的事。 | 项目说明和[决定记录](project-template/collaboration/decisions.md)草稿。沿用中文，询问未定的发布范围，跳过没有的语音和桌面功能。 |
-| 记录改动 | 现在页面会自动取新花期。请根据需求和差异写记录。 | 假设差异显示每 10 分钟请求一次，失败保留旧内容。[改动记录](project-template/collaboration/changes/_template.md)与[后台行为清单](project-template/collaboration/runtime-behaviors.md)草稿列出请求、间隔和失败策略。来源不明的决定待确认，审查留空。 |
+| 记录改动 | 现在页面会自动取新花期。请根据需求和差异写记录。 | 假设差异显示每 10 分钟请求一次，失败保留旧内容。[改动记录](project-template/collaboration/changes/_template.md)与[后台行为清单](project-template/collaboration/runtime-behaviors.md)草稿列出请求、间隔和失败策略。查不到决定出处的标「待核实」，审查留空。 |
 | 独立审查 | 另开未参与产出的窗口，把记录与实现对照。 | 若记录漏写了失败时仍显示旧内容，审查者在第二部分给出位置、依据和影响，说明哪些情况没有运行验证。 |
 | 全仓审查 | 请独立检查全站，复核上次的旧数据提示问题。 | [单独报告](project-template/collaboration/reviews/_audit-template.md)标出基线和方法，逐条回看旧发现。仅从代码推断的严重程度暂定。 |
 | 交接 | 我要换窗口，请交代剩余工作。 | [交接草稿](project-template/collaboration/handoffs/_template.md)列已确认的语言、尚未确认的请求间隔、未验证的断网表现和先读材料。不擅自保存。 |
